@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "kontent-ai-stdio": {
+      "command": "npx",
+      "args": ["@kontent-ai/mcp-server@latest", "stdio"],
+      "env": {
+        "KONTENT_API_KEY": "${env:KONTENT_API_KEY}",
+        "KONTENT_ENVIRONMENT_ID": "${env:KONTENT_ENVIRONMENT_ID}"
+      }
+    }
+  }
+}
